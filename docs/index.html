@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>보물지도 파인더 — FFXIV (KR)</title>
+<meta name="description" content="파이널판타지14 한국 서버용 보물지도 발굴 지점 카탈로그. 티어별 발굴 좌표를 한눈에.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>보물지도 파인더 <span class="sub">FFXIV · KR</span></h1>
+  <input id="search" type="search" placeholder="티어·지도명 검색 (예: 황금, Br'aax)" autocomplete="off">
+</header>
+
+<nav id="exp-tabs" aria-label="확장팩 필터"></nav>
+
+<main>
+  <aside id="tier-list" aria-label="티어 목록"></aside>
+  <section id="detail">
+    <p class="hint">왼쪽에서 보물지도 티어를 선택하세요.</p>
+  </section>
+</main>
+
+<footer>
+  <span id="stat"></span> ·
+  데이터: XIVAPI v2 + ffxiv-datamining-ko · 게임 데이터 © SQUARE ENIX (비영리 팬 도구)
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
